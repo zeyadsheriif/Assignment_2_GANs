@@ -1,0 +1,16 @@
+conda activate dsai490
+
+cd model
+
+python train.py --model transformer
+python train.py --model seq2seq
+python train.py --model vae
+python train.py --model ae
+python train.py --model gan
+
+
+python predict.py -i ../data/example_input.txt -o ../data/pred_transformer.txt --model transformer
+python predict.py -i ../data/example_input.txt -o ../data/pred_seq2seq.txt --model seq2seq
+python predict.py -i ../data/example_input.txt -o ../data/pred_vae.txt --model vae
+python predict.py -i ../data/example_input.txt -o ../data/pred_ae.txt --model ae
+python predict.py -i ../data/example_input.txt -o ../data/pred_gan.txt --model gan
